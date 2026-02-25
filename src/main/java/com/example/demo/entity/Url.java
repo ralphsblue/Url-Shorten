@@ -16,7 +16,7 @@ import lombok.RequiredArgsConstructor;
 })
 public class Url {
     @Id
-    private Integer id;
+    private Long id;
 
     @Column(nullable = false)
     private String url;

@@ -21,4 +21,4 @@ mvnw.cmd
 *.iml
 *.ipr
 
-aplication.properties
+application.properties

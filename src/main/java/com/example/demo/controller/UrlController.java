@@ -17,8 +17,7 @@ public class UrlController {
 
     private final UrlService urlService;
 
-    @RequestMapping("/shorten")
-    @PostMapping()
+    @PostMapping("/shorten")
     public ResponseEntity<UrlResposeDTO> shortenUrl(@RequestBody UrlRequestDTO url){
         return ResponseEntity.ok(urlService.saveUrl(url));
     }
